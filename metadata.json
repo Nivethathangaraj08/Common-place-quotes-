@@ -1,0 +1,6 @@
+{
+  "name": "Commonplace — Quote Archive",
+  "description": "Fetch random literary and philosophical quotes from an external API, persist every unique entry in a SQLite archive, bookmark favorites, and filter by category.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
